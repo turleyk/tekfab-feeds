@@ -15,6 +15,11 @@ https://feeds.tekfab.co.uk/
 
 A *configuration* is the SKU without its size, e.g. `2WAY-ALR-V0-R4-J0-P8`.
 
+## Who changes this repo
+All code changes to this repo are planned and logged in Zoho Projects **KMP 14 – Application Estate and Extensions**
+(Claude project "Application Estate and Extensions"), which owns TekFab's software estate (from 2 Dec 2026). Product data and feed rules are
+changed in `tekfab-product-data`, which republishes here.
+
 ## Changing things
 - **The feed:** change the product data or `config/merchant_feed.yaml` in `tekfab-product-data`. It republishes here by itself.
 - **An image:** replace the file here with the same name and commit. Google picks it up on its next fetch. Keep images at least 500 x 500 px (1500 px or more is better).
