@@ -3,6 +3,8 @@
 Public files for TekFab's Google Merchant Center feed, served by GitHub Pages at
 https://feeds.tekfab.co.uk/
 
+**Estate register:** every piece of TekFab software, which repo holds it and where it is live – see [`ESTATE.md` in turleyk/tekfab-zoho-automation](https://github.com/turleyk/tekfab-zoho-automation/blob/main/ESTATE.md).
+
 | Path | What it is |
 |------|------------|
 | `googleMerchant.xml` | The Google Merchant Center product feed. Built automatically from the private repo `tekfab-product-data` (workflow "Merchant Center feed") whenever product data, feed rules or product images change. **Do not edit here.** |
